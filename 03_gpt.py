@@ -29,7 +29,7 @@ from torch.nn import functional as F
 batch_size = 16       # how many independent chunks we process in parallel
 block_size = 32       # max context length: how many past chars the model can see
 max_iters = 5000
-eval_interval = 100
+eval_interval = 500   # print the loss every 500 steps
 learning_rate = 1e-3
 n_embd = 64           # size of the vector that represents each character
 n_head = 4            # attention heads per block
