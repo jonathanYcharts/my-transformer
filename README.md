@@ -63,12 +63,6 @@ The drop from 2.48 to 1.82 comes from **attention**: the GPT can look back at ea
 6. **Training loop.** The model guesses the next character, the loss measures how wrong it was, `loss.backward()` works out how to adjust every weight, and `optimizer.step()` adjusts them. This repeats thousands of times ("steps").
 7. **Generation.** The model predicts probabilities for the next character, samples one, appends it, and repeats.
 
-```
-text -> token ids -> token + position embeddings -> [Block x N] -> LayerNorm -> Linear -> next-char probabilities
-                                                       |
-                                     MultiHeadAttention (Head x n_head) + FeedForward
-```
-
 ## Credits
 
 - Andrej Karpathy, [Let's build GPT](https://www.youtube.com/watch?v=kCc8FmEb1nY) / [nanoGPT](https://github.com/karpathy/nanoGPT)
